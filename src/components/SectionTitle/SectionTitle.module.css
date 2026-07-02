@@ -1,0 +1,48 @@
+.wrapper {
+  margin-bottom: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+}
+
+.heading {
+  margin-top: var(--space-xs);
+  margin-bottom: var(--space-sm);
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+}
+
+.divider {
+  height: 2px;
+  width: 60px;
+  background-color: var(--color-accent); /* Antique Gold color */
+  margin-top: var(--space-xs);
+}
+
+/* Alignment rules */
+.left {
+  align-items: flex-start;
+  text-align: left;
+}
+
+.left .divider {
+  margin-right: auto;
+}
+
+.center {
+  align-items: center;
+  text-align: center;
+}
+
+.center .divider {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.right {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.right .divider {
+  margin-left: auto;
+}

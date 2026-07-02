@@ -1,0 +1,68 @@
+/* Import Playfair Display (Headings) and Poppins (Body) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* Typography variables and base defaults */
+:root {
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Poppins', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-secondary-text);
+  background-color: var(--color-bg-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1, h2, h3, h4,
+.h1, .h2, .h3, .h4 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: var(--space-md);
+}
+
+/* Responsive typography using clamp() or media queries */
+h1, .h1 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem); /* ~36px to 56px */
+  letter-spacing: -0.02em;
+}
+
+h2, .h2 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem); /* ~28px to 40px */
+  letter-spacing: -0.01em;
+}
+
+h3, .h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem); /* ~24px to 32px */
+}
+
+h4, .h4 {
+  font-size: clamp(1.25rem, 2vw, 1.5rem); /* ~20px to 24px */
+}
+
+/* Body and support styles */
+p, .body {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+  margin-bottom: var(--space-md);
+}
+
+small, .small {
+  font-size: 0.875rem; /* ~14px */
+  line-height: 1.5;
+  color: var(--color-secondary-text);
+}
+
+.caption {
+  font-size: 0.75rem; /* ~12px */
+  line-height: 1.4;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  font-weight: 600;
+}

@@ -1,0 +1,126 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background-color: transparent;
+  border-bottom: 1px solid rgba(109, 31, 31, 0.1);
+  padding: 1.25rem 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--color-primary);
+}
+
+.logoIcon {
+  height: 42px;
+  width: auto;
+  color: var(--color-accent);
+}
+
+.logoTextContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandName {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  line-height: 1.1;
+}
+
+.tagline {
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  color: var(--color-secondary-text);
+  font-weight: 600;
+  text-align: center;
+}
+
+.navMenu {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.navLink {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--color-secondary-text);
+  text-decoration: none;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid transparent;
+  transition: var(--transition);
+}
+
+.navLink:hover {
+  color: var(--color-primary);
+}
+
+.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-accent);
+}
+
+.ctaButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  background-color: transparent;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius);
+  color: var(--color-primary);
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: var(--transition);
+}
+
+.ctaIcon {
+  width: 16px;
+  height: 16px;
+  color: var(--color-accent);
+}
+
+.ctaButton:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.ctaButton:hover .ctaIcon {
+  color: var(--color-white);
+}
+
+@media (max-width: 992px) {
+  .navMenu {
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navMenu {
+    display: none; /* In a real app we'd build a mobile drawer/hamburger, let's keep it simple for now or hidden */
+  }
+}

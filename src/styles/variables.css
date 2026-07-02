@@ -1,0 +1,41 @@
+:root {
+  /* Heritage & Premium Color Palette */
+  --color-bg-primary: #F7F2EA;
+  --color-bg-secondary: #EFE5D6;
+  --color-card: #FFFDF8;
+
+  --color-primary: #6D1F1F; /* Rich Heritage Maroon */
+  --color-primary-hover: #521616; /* Deep Maroon */
+
+  --color-secondary-text: #4A3B34; /* Warm Earthy Brown */
+  --color-accent: #C89A3D; /* Antique Gold */
+
+  --color-white: #FFFFFF;
+
+  /* Spacing Scale (Rem-based for accessibility and responsiveness) */
+  --space-xs: 0.25rem;  /* 4px */
+  --space-sm: 0.5rem;   /* 8px */
+  --space-md: 1rem;     /* 16px */
+  --space-lg: 1.5rem;   /* 24px */
+  --space-xl: 2rem;     /* 32px */
+  --space-2xl: 4rem;    /* 64px */
+
+  /* Layout Widths */
+  --container-max-width: 1200px;
+  --container-padding: 1.5rem;
+
+  /* Border Radius */
+  --radius: 10px;
+
+  /* Transitions */
+  --transition: all 0.3s ease;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px rgba(0,0,0,0.08);
+
+  /* Responsive Breakpoints (reference for media queries) */
+  --bp-xs: 576px;
+  --bp-sm: 768px;
+  --bp-md: 992px;
+  --bp-lg: 1200px;
+}
