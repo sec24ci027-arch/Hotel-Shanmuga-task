@@ -1,8 +1,11 @@
+/* ============================================================
+   HERO SECTION
+   ============================================================ */
 .heroContainer {
   position: relative;
   width: 100%;
   height: 100vh;
-  min-height: 650px;
+  min-height: 680px;
   background-image: url('/hero_bg.png');
   background-size: cover;
   background-position: right center;
@@ -14,65 +17,60 @@
   overflow: hidden;
 }
 
-/* Beautiful fading gradient overlay matching screenshot */
 .overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(
-    90deg,
-    #F7F2EA 0%,
-    rgba(247, 242, 234, 0.98) 35%,
-    rgba(247, 242, 234, 0.8) 50%,
-    rgba(247, 242, 234, 0.2) 75%,
-    rgba(247, 242, 234, 0) 100%
-  );
+  inset: 0;
+  background: linear-gradient(90deg,
+      #F7F2EA 0%,
+      rgba(247, 242, 234, 0.98) 38%,
+      rgba(247, 242, 234, 0.72) 58%,
+      rgba(247, 242, 234, 0.10) 80%,
+      rgba(247, 242, 234, 0) 100%);
   z-index: 1;
 }
 
 .heroContent {
   position: relative;
   z-index: 2;
-  max-width: 580px;
+  max-width: 560px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 0;
 }
 
-/* Sub-Badge */
+/* Sub-badge */
 .subBadge {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.25rem;
 }
 
 .subLine {
   display: inline-block;
-  width: 20px;
+  width: 22px;
   height: 1px;
   background-color: var(--color-accent);
 }
 
 .subtitle {
-  font-family: var(--font-body);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.15em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
   color: var(--color-accent);
+  font-family: var(--font-body, sans-serif);
 }
 
-/* Main Title */
+/* Headline */
 .mainTitle {
-  font-family: var(--font-heading);
-  font-size: clamp(2.5rem, 5.5vw, 4.25rem);
+  font-family: var(--font-heading, serif);
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
   font-weight: 500;
   line-height: 1.15;
   color: var(--color-primary);
-  margin-bottom: 1.5rem;
   text-transform: uppercase;
+  margin: 0 0 1.25rem 0;
 }
 
 .highlightText {
@@ -81,11 +79,12 @@
 
 /* Description */
 .description {
-  font-family: var(--font-body);
-  font-size: 1.05rem;
-  line-height: 1.7;
+  font-family: var(--font-body, sans-serif);
+  font-size: 1rem;
+  line-height: 1.75;
   color: var(--color-secondary-text);
-  margin-bottom: 2.5rem;
+  margin: 0 0 2.25rem 0;
+  max-width: 460px;
   opacity: 0.9;
 }
 
@@ -93,73 +92,45 @@
 .buttonGroup {
   display: flex;
   gap: 1.25rem;
-  width: 100%;
+  flex-wrap: wrap;
 }
 
-.btnPrimary {
-  background-color: var(--color-primary) !important;
-  color: var(--color-white) !important;
-  border-color: var(--color-primary) !important;
-  font-weight: 600 !important;
-  display: flex !important;
-  align-items: center !important;
-  gap: 0.5rem !important;
-  padding: 0.85rem 2.25rem !important;
-  box-shadow: 0 4px 15px rgba(109, 31, 31, 0.15);
-}
-
-.btnPrimary:hover {
-  background-color: var(--color-primary-hover) !important;
-  box-shadow: 0 6px 20px rgba(109, 31, 31, 0.25);
-  transform: translateY(-2px);
-}
-
+.btnPrimary,
 .btnSecondary {
-  background-color: transparent !important;
-  border: 1px solid var(--color-secondary-text) !important;
-  color: var(--color-secondary-text) !important;
-  font-weight: 600 !important;
   display: flex !important;
   align-items: center !important;
   gap: 0.5rem !important;
-  padding: 0.85rem 2.25rem !important;
 }
 
-.btnSecondary:hover {
-  background-color: rgba(109, 31, 31, 0.05) !important;
-  border-color: var(--color-primary) !important;
-  color: var(--color-primary) !important;
-  transform: translateY(-2px);
-}
-
-.buttonIcon {
-  width: 16px;
-  height: 16px;
-}
-
-.buttonIconRight {
-  width: 14px;
-  height: 14px;
-}
-
-/* Scroll Down Indicator */
+/* ============================================================
+   SCROLL INDICATOR
+   ============================================================ */
 .scrollIndicator {
   position: absolute;
-  bottom: 2rem;
+  bottom: 3.5rem;
   left: 50%;
   transform: translateX(-50%);
+  z-index: 2;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.5rem;
-  z-index: 2;
-  opacity: 0.85;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.25s ease;
+  padding: 0.5rem;
+}
+
+.scrollIndicator:hover {
+  opacity: 1;
 }
 
 .scrollText {
-  font-family: var(--font-body);
-  font-size: 0.65rem;
-  font-weight: 600;
+  font-family: var(--font-body, sans-serif);
+  font-size: 0.6rem;
+  font-weight: 700;
   letter-spacing: 0.3em;
   color: var(--color-secondary-text);
 }
@@ -169,94 +140,265 @@
   height: 36px;
   border: 2px solid var(--color-secondary-text);
   border-radius: 12px;
-  position: relative;
   display: flex;
   justify-content: center;
+  align-items: flex-start;
+  padding-top: 5px;
 }
 
 .wheel {
-  width: 4px;
+  width: 3px;
   height: 8px;
   background-color: var(--color-primary);
   border-radius: 2px;
-  margin-top: 6px;
-  animation: scrollWheel 1.6s infinite ease-in-out;
+  animation: wheelScroll 1.6s infinite ease-in-out;
 }
 
 .scrollArrow {
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
   color: var(--color-accent);
-  animation: scrollArrow 1.6s infinite ease-in-out;
+  animation: arrowBounce 1.6s infinite ease-in-out;
 }
 
-/* Animations */
-@keyframes scrollWheel {
+@keyframes wheelScroll {
   0% {
     transform: translateY(0);
     opacity: 1;
   }
+
   50% {
-    transform: translateY(4px);
+    transform: translateY(5px);
     opacity: 0.3;
   }
+
   100% {
     transform: translateY(0);
     opacity: 1;
   }
 }
 
-@keyframes scrollArrow {
+@keyframes arrowBounce {
   0% {
     transform: translateY(0);
   }
+
   50% {
-    transform: translateY(3px);
+    transform: translateY(4px);
   }
+
   100% {
     transform: translateY(0);
   }
 }
 
-/* Responsive adjustments */
+/* ============================================================
+   WELCOME SECTION
+   ============================================================ */
+.welcomeSection {
+  background-color: var(--color-bg-secondary, #EFE5D6);
+  padding: 6rem 8%;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Centred heading block */
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.sectionTitle {
+  font-family: var(--font-heading, serif);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 0 0 0.85rem 0;
+  line-height: 1.2;
+}
+
+.sectionSubtitle {
+  font-family: var(--font-body, sans-serif);
+  font-size: 1.1rem;
+  color: var(--color-secondary-text);
+  margin: 0;
+  opacity: 0.85;
+  line-height: 1.6;
+}
+
+/* Two-column symmetric card grid */
+.cardsGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+/* Base card style — both cards share this */
+.card {
+  background-color: var(--color-card, #FFFDF8);
+  border-radius: 12px;
+  padding: 3rem 2.5rem;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border: 1px solid rgba(200, 154, 61, 0.12);
+}
+
+/* Accent card (right) — slightly different background */
+.cardAccent {
+  background-color: #fdf8f0;
+  border-color: rgba(200, 154, 61, 0.2);
+}
+
+/* Eyebrow label inside card */
+.cardEyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.eyebrowDash {
+  display: inline-block;
+  width: 20px;
+  height: 1.5px;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+}
+
+.eyebrowLabel {
+  font-family: var(--font-body, sans-serif);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--color-accent);
+}
+
+/* Card heading */
+.cardHeading {
+  font-family: var(--font-heading, serif);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin: 0;
+  line-height: 1.25;
+}
+
+/* Card body text */
+.cardText {
+  font-family: var(--font-body, sans-serif);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--color-secondary-text);
+  margin: 0;
+}
+
+/* Card CTA row */
+.cardActions {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+
+/* Promise list (right card) */
+.promiseList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  margin-top: auto;
+}
+
+.promiseItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-family: var(--font-body, sans-serif);
+  font-size: 1.05rem;
+  color: var(--color-secondary-text);
+  line-height: 1.55;
+}
+
+.promiseDot {
+  flex-shrink: 0;
+  width: 9px;
+  height: 9px;
+  background-color: var(--color-accent);
+  border-radius: 50%;
+  margin-top: 0.45rem;
+  box-shadow: 0 0 0 2px rgba(200, 154, 61, 0.2);
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
 @media (max-width: 992px) {
   .heroContainer {
     padding-left: 5%;
     background-position: 70% center;
   }
+
   .heroContent {
     max-width: 500px;
+  }
+
+  .welcomeSection {
+    padding: 5rem 5%;
+  }
+
+  .cardsGrid {
+    gap: 2rem;
   }
 }
 
 @media (max-width: 768px) {
   .heroContainer {
-    padding: 8rem 1.5rem 4rem 1.5rem;
+    padding: 7rem 1.5rem 4rem;
     align-items: flex-start;
     height: auto;
     min-height: 100vh;
     background-position: 75% center;
   }
+
   .overlay {
-    background: linear-gradient(
-      180deg,
-      rgba(247, 242, 234, 0.95) 0%,
-      rgba(247, 242, 234, 0.95) 60%,
-      rgba(247, 242, 234, 0.6) 100%
-    );
+    background: linear-gradient(180deg,
+        rgba(247, 242, 234, 0.97) 0%,
+        rgba(247, 242, 234, 0.92) 60%,
+        rgba(247, 242, 234, 0.55) 100%);
   }
+
   .heroContent {
-    width: 100%;
+    max-width: 100%;
   }
+
   .buttonGroup {
     flex-direction: column;
-    width: 100%;
   }
-  .btnPrimary, .btnSecondary {
-    width: 100%;
-    justify-content: center;
-  }
+
   .scrollIndicator {
     display: none;
+  }
+
+  .welcomeSection {
+    padding: 4rem 1.5rem;
+  }
+
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 2rem 1.5rem;
+  }
+
+  .cardActions {
+    flex-direction: column;
   }
 }

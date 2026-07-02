@@ -4,9 +4,9 @@ import styles from './Header.module.css';
 
 const NAV_LINKS = [
   { label: 'Home', path: '/' },
-  { label: 'Our Heritage', path: '/heritage' },
+  { label: 'Our Menu', path: '/menu' },
   { label: 'Catering', path: '/catering' },
-  { label: 'Visit Us', path: '/visit' },
+  { label: 'Visit Us', path: '/contact' },
 ];
 
 const Header: React.FC = () => {
@@ -63,7 +63,7 @@ const Header: React.FC = () => {
         </nav>
 
         {/* Order Now Button */}
-        <NavLink to="/order" className={styles.orderButton}>
+        <NavLink to="/menu" className={styles.orderButton}>
           Order Now
         </NavLink>
 
@@ -100,7 +100,7 @@ const Header: React.FC = () => {
             </li>
           ))}
           <li style={{ transitionDelay: isMenuOpen ? `${NAV_LINKS.length * 0.06}s` : '0s' }}>
-            <NavLink to="/order" className={styles.mobileOrderButton} onClick={closeMenu}>
+            <NavLink to="/menu" className={styles.mobileOrderButton} onClick={closeMenu}>
               Order Now
             </NavLink>
           </li>
