@@ -1,6 +1,6 @@
 import React from 'react';
 import { Outlet } from 'react-router-dom';
-import { Header } from '../components';
+import { Header, Footer } from '../components';
 
 const RootLayout: React.FC = () => {
   return (
@@ -9,6 +9,7 @@ const RootLayout: React.FC = () => {
       <main className="main-content">
         <Outlet />
       </main>
+      <Footer />
     </div>
   );
 };
