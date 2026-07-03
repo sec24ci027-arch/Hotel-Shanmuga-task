@@ -1,12 +1,12 @@
 import React from 'react';
+import ContactSection from '../components/Contact/Contact';
 
+/**
+ * Contact page — renders the full Contact section component.
+ * The Navbar and Footer are provided by RootLayout (see layouts/RootLayout).
+ */
 const Contact: React.FC = () => {
-  return (
-    <div className="container section">
-      <h1>Contact & Visit Us</h1>
-      <p>Locate our heritage house and reserve your table.</p>
-    </div>
-  );
+  return <ContactSection />;
 };
 
 export default Contact;

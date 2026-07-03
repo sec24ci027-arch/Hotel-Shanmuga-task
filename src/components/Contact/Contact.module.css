@@ -1,0 +1,569 @@
+/* ============================================================
+   Contact.module.css
+   Heritage-inspired Contact section for Hotel Shanmuga Bhavaan
+   All spacing, colors, and radii use global design-system tokens.
+   ============================================================ */
+
+/* ─────────────────────────────────────────────
+   PAGE WRAPPER
+───────────────────────────────────────────── */
+.contactPage {
+  background-color: var(--color-bg-primary);
+}
+
+/* ─────────────────────────────────────────────
+   1. HERO SECTION
+───────────────────────────────────────────── */
+.heroSection {
+  background-color: var(--color-bg-secondary);
+  text-align: center;
+  border-bottom: 1px solid rgba(200, 154, 61, 0.18);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle kolam-inspired background pattern */
+.heroSection::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+      circle at 20% 50%,
+      rgba(200, 154, 61, 0.04) 0%,
+      transparent 60%
+    ),
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(109, 31, 31, 0.04) 0%,
+      transparent 60%
+    );
+  pointer-events: none;
+}
+
+.heroCaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.heroCaptionLine {
+  display: block;
+  height: 1px;
+  width: 48px;
+  background-color: var(--color-accent);
+  opacity: 0.6;
+}
+
+.heroSubtitle {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--color-secondary-text);
+  opacity: 0.9;
+}
+
+/* ─────────────────────────────────────────────
+   2. INFO CARDS GRID
+───────────────────────────────────────────── */
+.infoSection {
+  background-color: var(--color-bg-primary);
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+}
+
+.infoCard {
+  background-color: var(--color-card);
+  border: 1px solid rgba(200, 154, 61, 0.15);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-xl) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+  transition: var(--transition);
+}
+
+.infoCard:hover {
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.11);
+  transform: translateY(-3px);
+  border-color: rgba(200, 154, 61, 0.3);
+}
+
+/* Icon bubble */
+.iconBubble {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: rgba(109, 31, 31, 0.07);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: var(--transition);
+}
+
+.infoCard:hover .iconBubble {
+  background-color: rgba(200, 154, 61, 0.12);
+}
+
+.infoIcon {
+  width: 24px;
+  height: 24px;
+  color: var(--color-primary);
+  transition: var(--transition);
+}
+
+.infoCard:hover .infoIcon {
+  color: var(--color-accent);
+}
+
+/* Card text */
+.infoContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.infoLabel {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: var(--space-xs);
+}
+
+.infoLine {
+  font-size: 0.9rem;
+  color: var(--color-secondary-text);
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+.infoLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: var(--space-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: var(--transition);
+}
+
+.infoLink:hover {
+  color: var(--color-accent);
+  gap: 8px;
+}
+
+/* ─────────────────────────────────────────────
+   3. FORM SECTION — Two-column layout
+───────────────────────────────────────────── */
+.formSection {
+  background-color: var(--color-bg-secondary);
+  border-top: 1px solid rgba(200, 154, 61, 0.12);
+  border-bottom: 1px solid rgba(200, 154, 61, 0.12);
+}
+
+.formLayout {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: var(--space-2xl);
+  align-items: start;
+}
+
+/* ── Form card ── */
+.formCard {
+  background-color: var(--color-card);
+  border: 1px solid rgba(200, 154, 61, 0.15);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-2xl);
+}
+
+.formCardHeader {
+  margin-bottom: var(--space-xl);
+}
+
+/* Form rows and groups */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.formLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  letter-spacing: 0.02em;
+}
+
+/* Unified input + textarea style */
+.formInput {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  color: var(--color-secondary-text);
+  background-color: var(--color-bg-primary);
+  border: 1.5px solid rgba(74, 59, 52, 0.2);
+  border-radius: var(--radius);
+  transition: var(--transition);
+  outline: none;
+  box-sizing: border-box;
+}
+
+.formInput::placeholder {
+  color: rgba(74, 59, 52, 0.45);
+  font-size: 0.9rem;
+}
+
+.formInput:hover {
+  border-color: rgba(109, 31, 31, 0.35);
+}
+
+.formInput:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(109, 31, 31, 0.08);
+  background-color: var(--color-card);
+}
+
+.formTextarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.formFooter {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.formNote {
+  font-size: 0.8rem;
+  color: var(--color-secondary-text);
+  opacity: 0.7;
+  margin-bottom: 0;
+}
+
+/* ─────────────────────────────────────────────
+   4. SIDEBAR
+───────────────────────────────────────────── */
+.sidebarColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+/* ── Business Hours Card ── */
+.hoursCard {
+  background-color: var(--color-card);
+  border: 1px solid rgba(200, 154, 61, 0.15);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-xl) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.hoursHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.hoursIcon {
+  width: 22px;
+  height: 22px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+.hoursTitle {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 0;
+}
+
+/* Open daily badge */
+.openBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  background-color: rgba(200, 154, 61, 0.1);
+  border: 1px solid rgba(200, 154, 61, 0.25);
+  border-radius: 20px;
+  padding: 0.3rem 0.85rem;
+  width: fit-content;
+}
+
+.openDot {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  /* Gentle pulse */
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.6; transform: scale(0.85); }
+}
+
+.openText {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.hoursDivider {
+  height: 1px;
+  background-color: rgba(200, 154, 61, 0.18);
+}
+
+.hoursList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.hoursRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed rgba(74, 59, 52, 0.1);
+}
+
+.hoursRow:last-child {
+  border-bottom: none;
+}
+
+.hoursRowHighlight .hoursTime {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.hoursDay {
+  font-size: 0.875rem;
+  color: var(--color-secondary-text);
+  font-weight: 500;
+}
+
+.hoursTime {
+  font-size: 0.875rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.hoursNote {
+  font-size: 0.78rem;
+  color: var(--color-secondary-text);
+  opacity: 0.65;
+  margin-bottom: 0;
+  font-style: italic;
+}
+
+/* ── Social Links ── */
+.socialSection {
+  background-color: var(--color-card);
+  border: 1px solid rgba(200, 154, 61, 0.15);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.socialLabel {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0;
+}
+
+.socialList {
+  list-style: none;
+  display: flex;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.socialItem {
+  /* flex child only */
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(109, 31, 31, 0.25);
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: var(--transition);
+  background-color: transparent;
+}
+
+.socialLink:hover,
+.socialLink:focus-visible {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  background-color: rgba(200, 154, 61, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ─────────────────────────────────────────────
+   5. MAP SECTION
+───────────────────────────────────────────── */
+.mapSection {
+  background-color: var(--color-bg-primary);
+}
+
+.mapWrapper {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid rgba(200, 154, 61, 0.15);
+  width: 100%;
+  /* Aspect ratio: 16/5 for a wide, scenic map strip */
+  position: relative;
+  padding-top: 38%;
+}
+
+.mapIframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* ─────────────────────────────────────────────
+   RESPONSIVE BREAKPOINTS
+───────────────────────────────────────────── */
+
+/* 1200px — 4-column info → 2-column */
+@media (max-width: 1200px) {
+  .infoGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 992px — form layout drops sidebar below */
+@media (max-width: 992px) {
+  .formLayout {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+
+  .sidebarColumn {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .hoursCard,
+  .socialSection {
+    flex: 1 1 280px;
+  }
+}
+
+/* 768px — 2-col info → 1-col, form row → stacked */
+@media (max-width: 768px) {
+  .infoGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .formRow {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .formCard {
+    padding: var(--space-xl) var(--space-lg);
+  }
+
+  .formFooter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sidebarColumn {
+    flex-direction: column;
+  }
+
+  .mapWrapper {
+    padding-top: 56%;
+  }
+
+  .heroSubtitle {
+    font-size: 0.95rem;
+  }
+}
+
+/* 576px — extra small phones */
+@media (max-width: 576px) {
+  .infoCard {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .formCard {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .socialList {
+    gap: var(--space-sm);
+  }
+
+  .socialLink {
+    width: 42px;
+    height: 42px;
+  }
+
+  .mapWrapper {
+    padding-top: 70%;
+  }
+
+  .heroCaptionLine {
+    width: 28px;
+  }
+}
