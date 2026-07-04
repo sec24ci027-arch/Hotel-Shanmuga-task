@@ -41,7 +41,7 @@ const Header: React.FC = () => {
           <div className={styles.brandNameContainer}>
             <span className={styles.brandPrefix}>HOTEL</span>
             <span className={styles.brandMain}>
-              SHANMUGA <span className={styles.brandMainSecondWord}>BHAVAAN</span>
+              SHANMUGA BHAVAAN <span className={styles.brandMainSecondWord}></span>
             </span>
             <span className={styles.brandTagline}>Pure Vegetarian Heritage Restaurant</span>
           </div>
