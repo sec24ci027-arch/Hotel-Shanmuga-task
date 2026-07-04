@@ -37,10 +37,13 @@ const Header: React.FC = () => {
       <div className={styles.container}>
         {/* Logo */}
         <NavLink to="/" className={styles.logo} onClick={closeMenu}>
-          <span className={styles.logoIcon}>🛕</span>
-          <div className={styles.logoText}>
-            <span className={styles.logoTitle}>Shanmuga Bhavaan</span>
-            <span className={styles.logoSubtitle}>Since 1978</span>
+          <img src="/images/logo.png" alt="Hotel Shanmuga Bhavaan Official Logo" className={styles.logoImage} />
+          <div className={styles.brandNameContainer}>
+            <span className={styles.brandPrefix}>HOTEL</span>
+            <span className={styles.brandMain}>
+              SHANMUGA <span className={styles.brandMainSecondWord}>BHAVAAN</span>
+            </span>
+            <span className={styles.brandTagline}>Pure Vegetarian Heritage Restaurant</span>
           </div>
         </NavLink>
 

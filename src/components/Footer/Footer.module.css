@@ -29,11 +29,14 @@
   gap: 14px;
 }
 
-.brandTitle {
-  font-family: var(--font-heading, 'Playfair Display', serif);
-  color: var(--color-maroon, #6D1F1F);
-  font-size: 22px;
-  font-weight: 700;
+.footerLogo {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  border: 2px solid #C89A3D;
+  align-self: flex-start;
+  object-fit: cover;
+  box-sizing: border-box;
 }
 
 .brandTagline {

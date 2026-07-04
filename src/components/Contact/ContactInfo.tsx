@@ -11,6 +11,8 @@ interface ContactInfoItem {
   lines: string[];
   href?: string;
   hrefLabel?: string;
+  target?: string;
+  rel?: string;
 }
 
 /**
@@ -39,10 +41,14 @@ const ContactInfo: React.FC = () => {
       ),
       label: 'Our Address',
       lines: [
-        '42, Shanmuga Nagar, Vadapalani',
-        'Chennai – 600 026',
-        'Tamil Nadu, India',
+        'No. 56, East Coast Road, Thiruvanmiyur',
+        'Chennai – 600 041',
+        '(Opposite RTO Office)',
       ],
+      href: 'https://www.google.com/maps/place/Hotel+shanmuga+bhavaan/@12.985129,80.1222608,12z/data=!4m14!1m7!3m6!1s0x3a525d0033715a23:0xd140e4c1de0630b0!2sHotel+shanmuga+bhavaan!8m2!3d12.9820327!4d80.259533!16s%2Fg%2F11xydvqrqp!3m5!1s0x3a525d0033715a23:0xd140e4c1de0630b0!8m2!3d12.9820327!4d80.259533!16s%2Fg%2F11xydvqrqp?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D',
+      hrefLabel: 'View Location on Google Maps',
+      target: '_blank',
+      rel: 'noopener noreferrer',
     },
     {
       id: 'phone',
@@ -62,8 +68,8 @@ const ContactInfo: React.FC = () => {
         </svg>
       ),
       label: 'Phone & Reservations',
-      lines: ['+91 44 2374 5678', '+91 98400 12345'],
-      href: 'tel:+914423745678',
+      lines: ['+91 79044 79451'],
+      href: 'tel:+917904479451',
       hrefLabel: 'Call us',
     },
     {
@@ -85,8 +91,8 @@ const ContactInfo: React.FC = () => {
         </svg>
       ),
       label: 'Email Us',
-      lines: ['info@shanmugabhavaan.com', 'reservations@shanmugabhavaan.com'],
-      href: 'mailto:info@shanmugabhavaan.com',
+      lines: ['shanmugapriyaraja31@gmail.com'],
+      href: 'mailto:shanmugapriyaraja31@gmail.com',
       hrefLabel: 'Send email',
     },
     {
@@ -134,6 +140,8 @@ const ContactInfo: React.FC = () => {
                 href={item.href}
                 className={styles.infoLink}
                 aria-label={item.hrefLabel}
+                target={item.target}
+                rel={item.rel}
               >
                 {item.hrefLabel}
                 <svg

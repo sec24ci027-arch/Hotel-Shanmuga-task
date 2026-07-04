@@ -5,7 +5,6 @@ import ContactInfo from './ContactInfo';
 import ContactForm from './ContactForm';
 import BusinessHours from './BusinessHours';
 import SocialLinks from './SocialLinks';
-import MapEmbed from './MapEmbed';
 
 /**
  * Contact — the main orchestrating component for the Contact section.
@@ -54,7 +53,7 @@ const Contact: React.FC = () => {
 
       {/* ─── 3. Form + Business Hours ─── */}
       <section
-        className={`${styles.formSection} section`}
+        className={styles.formSection}
         aria-label="Contact form and business hours"
       >
         <div className="container">
@@ -83,20 +82,7 @@ const Contact: React.FC = () => {
         </div>
       </section>
 
-      {/* ─── 4. Map ─── */}
-      <section
-        className={`${styles.mapSection} section`}
-        aria-label="Find us on the map"
-      >
-        <div className="container">
-          <SectionTitle
-            title="Find Us"
-            subtitle="Our Location"
-            align="center"
-          />
-          <MapEmbed />
-        </div>
-      </section>
+
 
     </main>
   );

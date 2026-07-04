@@ -7,6 +7,7 @@ import Menu from './pages/Menu';
 import Catering from './pages/Catering';
 import Gallery from './pages/Gallery';
 import Contact from './pages/Contact';
+import Terms from './pages/Terms';
 
 const App: React.FC = () => {
   return (
@@ -19,6 +20,7 @@ const App: React.FC = () => {
           <Route path="catering" element={<Catering />} />
           <Route path="gallery" element={<Gallery />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="terms" element={<Terms />} />
         </Route>
       </Routes>
     </Router>

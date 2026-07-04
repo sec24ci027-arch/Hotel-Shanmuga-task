@@ -63,7 +63,7 @@ const ContactForm: React.FC = () => {
             name="phone"
             type="tel"
             className={styles.formInput}
-            placeholder="+91 98765 43210"
+            placeholder="+91 79044 79451"
             autoComplete="tel"
           />
         </div>

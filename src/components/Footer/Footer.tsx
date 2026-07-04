@@ -14,7 +14,7 @@ const Footer: React.FC = () => {
       <div className={styles.container}>
         {/* Brand column */}
         <div className={styles.column}>
-          <h3 className={styles.brandTitle}>Shanmuga Bhavaan</h3>
+          <img src="/images/logo.png" alt="Hotel Shanmuga Bhavaan Official Logo" className={styles.footerLogo} />
           <p className={styles.brandTagline}>
             Authentic South Indian vegetarian heritage, served with tradition
             and warmth since 1978.
@@ -34,11 +34,28 @@ const Footer: React.FC = () => {
 
         {/* Contact */}
         <div className={styles.column}>
-          <h4 className={styles.columnHeading}>Contact</h4>
+          <h4 className={styles.columnHeading}>Contact Us</h4>
           <ul className={styles.linkList}>
-            <li className={styles.plainText}>+91 98765 43210</li>
-            <li className={styles.plainText}>hello@shanmugabhavaan.com</li>
-            <li className={styles.plainText}>Chennai, Tamil Nadu</li>
+            <li>
+              <a href="tel:+917904479451" className={styles.link}>
+                📞 +91 79044 79451
+              </a>
+            </li>
+            <li>
+              <a href="mailto:shanmugapriyaraja31@gmail.com" className={styles.link}>
+                ✉ shanmugapriyaraja31@gmail.com
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.google.com/maps/place/Hotel+shanmuga+bhavaan/@12.985129,80.1222608,12z/data=!4m14!1m7!3m6!1s0x3a525d0033715a23:0xd140e4c1de0630b0!2sHotel+shanmuga+bhavaan!8m2!3d12.9820327!4d80.259533!16s%2Fg%2F11xydvqrqp!3m5!1s0x3a525d0033715a23:0xd140e4c1de0630b0!8m2!3d12.9820327!4d80.259533!16s%2Fg%2F11xydvqrqp?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.link}
+              >
+                📍 View Location on Google Maps
+              </a>
+            </li>
           </ul>
         </div>
 
@@ -60,7 +77,13 @@ const Footer: React.FC = () => {
       </div>
 
       <div className={styles.bottomBar}>
-        <p>© {year} Shanmuga Bhavaan. All rights reserved.</p>
+        <p>
+          © {year} Shanmuga Bhavaan. All rights reserved.
+          {' | '}
+          <Link to="/terms" style={{ color: 'inherit', textDecoration: 'none', marginLeft: '8px', transition: 'color 0.25s ease' }} onMouseOver={(e) => e.currentTarget.style.color = '#6D1F1F'} onMouseOut={(e) => e.currentTarget.style.color = 'inherit'}>
+            Terms & Conditions
+          </Link>
+        </p>
       </div>
     </footer>
   );

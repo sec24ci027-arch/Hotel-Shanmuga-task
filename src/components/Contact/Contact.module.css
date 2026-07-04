@@ -172,6 +172,7 @@
   background-color: var(--color-bg-secondary);
   border-top: 1px solid rgba(200, 154, 61, 0.12);
   border-bottom: 1px solid rgba(200, 154, 61, 0.12);
+  padding: var(--space-2xl) 0 var(--space-sm);
 }
 
 .formLayout {
@@ -424,9 +425,6 @@
   align-items: center;
 }
 
-.socialItem {
-  /* flex child only */
-}
 
 .socialLink {
   display: flex;
